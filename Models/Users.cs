@@ -1,4 +1,4 @@
-﻿namespace API_Kazakov.Models
+﻿namespace API_Osennikov.Models
 {
     public class Users
     {

@@ -1,13 +1,13 @@
-﻿using API_Kazakov.Contexts;
-using API_Kazakov.Models;
+﻿using API_Osennikov.Contexts;
+using API_Osennikov.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using Task = API_Kazakov.Models.Task;
+using Task = API_Osennikov.Models.Task;
 
-namespace API_Kazakov.Controllers
+namespace API_Osennikov.Controllers
 {
     [Route("api/[controller]")]
     [ApiExplorerSettings(GroupName = "v1")]

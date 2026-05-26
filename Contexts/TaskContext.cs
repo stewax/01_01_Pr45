@@ -1,8 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using API_Kazakov.Models;
-using Task = API_Kazakov.Models.Task; // Псевдоним, чтобы избежать конфликта с System.Threading.Tasks.Task
+using API_Osennikov.Models;
+using Task = API_Osennikov.Models.Task; // Псевдоним, чтобы избежать конфликта с System.Threading.Tasks.Task
 
-namespace API_Kazakov.Contexts
+namespace API_Osennikov.Contexts
 {
     public class TaskContext : DbContext
     {

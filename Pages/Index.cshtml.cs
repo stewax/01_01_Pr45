@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
-namespace API_Kazakov.Pages
+namespace API_Osennikov.Pages
 {
     public class IndexModel : PageModel
     {

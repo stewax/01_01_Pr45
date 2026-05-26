@@ -2,11 +2,11 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using API_Kazakov.Contexts;
-using API_Kazakov.Models;
+using API_Osennikov.Contexts;
+using API_Osennikov.Models;
 using BCrypt;
 
-namespace API_Kazakov.Controller
+namespace API_Osennikov.Controller
 {
     [Microsoft.AspNetCore.Mvc.Route("api/usersController")]
     [ApiExplorerSettings(GroupName = "v2")]

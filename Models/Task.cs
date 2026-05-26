@@ -1,7 +1,7 @@
 ﻿using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace API_Kazakov.Models
+namespace API_Osennikov.Models
 {
     /// <summary>
     /// Класс Задачи

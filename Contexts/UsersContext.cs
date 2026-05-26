@@ -1,7 +1,7 @@
-﻿using API_Kazakov.Models;
+﻿using API_Osennikov.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace API_Kazakov.Contexts
+namespace API_Osennikov.Contexts
 {
     public class UsersContext : DbContext
     {

@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36717.8 d17.14
+VisualStudioVersion = 17.14.36717.8
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API_Kazakov", "API_Kazakov.csproj", "{493E66E6-DBA7-4C0E-A83D-6EF160FBBCCA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API_Osennikov", "API_Osennikov.csproj", "{493E66E6-DBA7-4C0E-A83D-6EF160FBBCCA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
